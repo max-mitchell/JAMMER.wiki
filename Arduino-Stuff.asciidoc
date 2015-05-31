@@ -3,7 +3,9 @@
 This is only useful if you have a Trellis LED board.
 If you do not, then you only need the Processing side of the project.
 
-### TrellisTest_Modded: What it does
+## TrellisTest_Modded
+
+### What it does
 
 The TrellisTest code serves as the link between the Trellis board (the big LED grid) and Processing.
 Because there is no Trellis library for Processing, this code instead sends button data over via serial port.
