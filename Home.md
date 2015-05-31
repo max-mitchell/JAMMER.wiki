@@ -1,5 +1,9 @@
 # Welcome to JAMMER
 
-### [[The Arduino Side|Arduino Stuff]]
+## [[The Arduino Side|Arduino Stuff]]
 
-### The Processing Side
+Understanding the Arduino-Processing link up
+
+## The Processing Side
+
+Understanding the Processing code
