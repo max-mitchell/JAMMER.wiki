@@ -5,8 +5,7 @@ If you do not, then you only need the Processing side of the project.
 
 ### What it does
 
-The TrellisTest code serves as the link between the Trellis board (the big LED grid) and Processing.
-Because there is no Trellis library for Processing, this code instead sends button data over via serial port.
+The TrellisTest code serves as the link between the second Arduino with the Trellis board (the big LED grid) and Processing. Because of the Arduino-Firmata library for Processing, we could directly link our other Arduino board to the Processing sketch. However, to properly use the Trellis board we had to use the Arduino-Trellis library. As this was not a standard Arduino library, it was not a part of the Firmata library. Thus, we had no means of controlling the Trellis directly from Processing.
 
 ### How it works
 
