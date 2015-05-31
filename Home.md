@@ -1,5 +1,5 @@
 # Welcome to JAMMER
 
-### The Arduino Side 
+### [[The Arduino Side|Arduino Stuff]]
 
 ### The Processing Side
