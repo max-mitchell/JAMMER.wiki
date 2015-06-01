@@ -8,4 +8,4 @@ This was the first draft of our design
 
 A preliminary user interface for use before the Arduino interface was functioning.
 
-![First UI](
+![First UI](https://cloud.githubusercontent.com/assets/12202493/7904880/8840cff8-07da-11e5-8a19-1a73da477669.png)
