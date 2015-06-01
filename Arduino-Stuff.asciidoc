@@ -9,7 +9,7 @@ The TrellisTest code serves as the link between the second Arduino with the Trel
 
 ### How it works
 
-When the program initializes, it saves the `int` value of each button as a four letter `String`. It then sticks this `String` in that button's corresponding slot in a 64 spot `String` array.
+When the program initializes, it saves the `int` value of each button as a two letter `String`. It then sticks this `String` in that button's corresponding slot in a 64 spot `String` array.
 
 When a button is pressed or released, another array (a 64 spot `boolean` array) is accessed. Here, the button's slot in the `boolean` array is flipped whenever the button's state (up or down) changes. 
 
